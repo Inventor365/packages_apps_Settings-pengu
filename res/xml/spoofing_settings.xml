@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     SPDX-FileCopyrightText: 2026 Neoteric OS
+     SPDX-FileCopyrightText: 2026 The PenguinOS Project
      SPDX-License-Identifier: Apache-2.0
 -->
-<PreferenceScreen 
+<PreferenceScreen
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:settings="http://schemas.android.com/apk/res-auto"
     android:key="spoofing_settings"
@@ -34,6 +34,36 @@
             android:title="@string/game_spoofing_title"
             android:summary="@string/game_spoofing_summary"
             android:fragment="com.android.settings.custom.spoofing.GameSpoofing" />
+    </PreferenceCategory>
+
+    <!-- Device & Feature Spoofing Category -->
+    <PreferenceCategory
+        android:key="spoofing_features_category"
+        android:title="@string/spoofing_features_category">
+
+        <Preference
+            android:key="pixel_props"
+            android:title="@string/spoofing_pixel_props_title"
+            android:summary="@string/spoofing_pixel_props_summary"
+            android:fragment="com.android.settings.custom.spoofing.PixelPropsSettings" />
+
+        <Preference
+            android:key="tensor_spoof"
+            android:title="@string/tensor_spoof_title"
+            android:summary="@string/tensor_spoof_summary"
+            android:fragment="com.android.settings.custom.spoofing.TensorTargetsSettings" />
+
+        <com.android.settings.custom.preference.SecureSettingSwitchPreference
+            android:key="pi_photos_spoof"
+            android:title="@string/spoofing_photos_title"
+            android:summary="@string/spoofing_photos_summary"
+            android:defaultValue="false" />
+
+        <com.android.settings.custom.preference.SecureSettingSwitchPreference
+            android:key="pi_snapchat_spoof"
+            android:title="@string/spoofing_snap_title"
+            android:summary="@string/spoofing_snap_summary"
+            android:defaultValue="false" />
     </PreferenceCategory>
 
     <!-- Hardware & App Spoofing Category -->
@@ -78,6 +108,11 @@
             android:title="@string/usb_mode_picker_dialog_title"
             android:summary="@string/usb_mode_picker_dialog_summary"
             android:defaultValue="true" />
+
+        <Preference
+            android:key="spoofing_reset_defaults"
+            android:title="@string/spoofing_reset_defaults_title"
+            android:summary="@string/spoofing_reset_defaults_summary" />
     </PreferenceCategory>
 
 </PreferenceScreen>
