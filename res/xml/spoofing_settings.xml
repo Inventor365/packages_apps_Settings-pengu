@@ -28,6 +28,13 @@
             android:summary="@string/tricky_store_summary"
             android:fragment="com.android.settings.custom.spoofing.TrickyStore" />
 
+        <!-- Hide Applist (HMA-OSS) -->
+        <Preference
+            android:key="app_hide"
+            android:title="@string/app_hide_title"
+            android:summary="@string/app_hide_summary"
+            android:fragment="com.android.settings.custom.spoofing.AppHideSettings" />
+
         <!-- Game spoofing -->
         <Preference
             android:key="game_spoofing"

@@ -47,6 +47,7 @@ public class PenguinLabLinkActivity extends SubSettings {
             "com.android.settings.system.spoofing.AdvancedAppSpoofSettings",
             "com.android.settings.custom.spoofing.PlayIntegrityFix",
             "com.android.settings.custom.spoofing.TrickyStore",
+            "com.android.settings.custom.spoofing.AppHideSettings",
             "com.android.settings.custom.spoofing.GameSpoofing",
             "com.android.settings.custom.spoofing.PixelPropsSettings",
             "com.android.settings.custom.spoofing.TensorTargetsSettings",
